@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html>
-   <head>
+     <head>
         <title>Workshop HTML</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
         <meta charset="UFT-8">
-</head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+
 <style>
   h1{
     display: inline-block;
     font-size: xx-large;
-    background-color: #f7c2e7ff;
+    background-color: #F7E6F2FF;
     box-sizing: content-box;
     box-shadow: 0 0 10px rgba(0,0,0,0.1);
     padding: 20px;
@@ -18,12 +20,12 @@
   }
   body {
     font-family: Arial, sans-serif;
-    background-color: #fcaaf8ff;
+    background-color: #C9C4C8FF;
     margin: 20px;
     
   }
   form{
-    background-color: #ef80f3ff;
+    background-color: #C5B8C5FF;
     box-sizing: content-box;
     box-shadow: 0 0 10px rgba(0,0,0,0.1);
     padding: 20px;

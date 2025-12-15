@@ -32,6 +32,7 @@
     <script>
         function myfunc() {
             console.log(document.getElementById('myinput').value)
+            
         }
         let myfunc2 = function() {
             console.log('myfunc2 called')
