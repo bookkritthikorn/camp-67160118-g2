@@ -1,58 +1,71 @@
 <!DOCTYPE html>
 <html>
-     <head>
+    <head>
         <title>Workshop HTML</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta charset="UFT-8">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     </head>
 
 <style>
-  h1{
-    display: inline-block;
-    font-size: xx-large;
-    background-color: #F7E6F2FF;
-    box-sizing: content-box;
+  h1 {
+    font-family: monospace;
+    font-size:auto;
+    background-color: #fdabf6;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    width: auto;
+  }
+  h2 {
+    font-family: monospace;
+    font-size:auto;
+    background-color: #fdabf6;
     box-shadow: 0 0 10px rgba(0,0,0,0.1);
     padding: 20px;
     border-radius: 20px;
-    margin: auto;
+    margin-bottom: 20px;
+    width: auto;
   }
+
   body {
-    font-family: Arial, sans-serif;
-    background-color: #C9C4C8FF;
+    font-family: monospace;
+    background-color: #fdabf6;
     margin: 20px;
-    
-  }
-  form{
-    background-color: #C5B8C5FF;
-    box-sizing: content-box;
     box-shadow: 0 0 10px rgba(0,0,0,0.1);
     padding: 20px;
     border-radius: 20px;
-    margin-right: 75%;
-    
+    margin-bottom: 20px;
+    width: auto;
   }
-  button{
+
+  form {
+    
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    border-radius: 20px;
+    width: auto;
+  }
+
+  button {
     box-shadow: 0 0 10px rgba(0,0,0,0.1);
   }
-  input{
-    border-style: round;
-    border-radius: 3px;
-    border-width: 1px;
-    display: inline-block;
+
+  input, select {
+    border: 1px solid #ccc;
+    border-radius: 4px;
     margin-top: 4px;
   }
-  label{
+
+  label {
     font-size: large;
-  } 
-
-
+  }
 </style>
-    <body>
-        <h1>template/default.blade.php</h1>
-        @yield('content')
-      @stack('scripts')
-</body>
 
+    <body>
+        <!-- <h1>template/default.blade.php</h1> -->
+        @yield('content')
+        @stack('scripts')
+    </body>
 </html>
